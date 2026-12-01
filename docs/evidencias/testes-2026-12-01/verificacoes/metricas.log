@@ -1,0 +1,205 @@
+{
+  "checkedFiles": 111,
+  "totalLoc": 10108,
+  "totalFunctions": 1189,
+  "maxCyclomaticComplexity": 10,
+  "maxFunctionLines": 136,
+  "maxFileLines": 259,
+  "comparison": {
+    "cyclomaticComplexity": "B low risk",
+    "functionLines": "C guarded",
+    "fileLines": "C guarded"
+  },
+  "topComplexFunctions": [
+    {
+      "file": "packages/pyodide-agents/src/pyodide.worker.ts",
+      "name": "responseForRequest",
+      "line": 70,
+      "lines": 24,
+      "cyclomaticComplexity": 10
+    },
+    {
+      "file": "packages/react-viewer/src/presentation/rectangularRoi.ts",
+      "name": "<anonymous>",
+      "line": 92,
+      "lines": 10,
+      "cyclomaticComplexity": 10
+    },
+    {
+      "file": "apps/viewer-demo/src/DemoIrdosePanel.tsx",
+      "name": "DemoIrdosePanel",
+      "line": 39,
+      "lines": 88,
+      "cyclomaticComplexity": 9
+    },
+    {
+      "file": "packages/renderer-cornerstone/src/fusionOverlayRenderer.ts",
+      "name": "drawLayers",
+      "line": 108,
+      "lines": 43,
+      "cyclomaticComplexity": 9
+    },
+    {
+      "file": "apps/viewer-demo/src/PyScriptEditorWorkspace.tsx",
+      "name": "runScript",
+      "line": 59,
+      "lines": 39,
+      "cyclomaticComplexity": 9
+    },
+    {
+      "file": "packages/renderer-cornerstone/src/fusionOverlayRenderer.ts",
+      "name": "drawOverlayWithPatientGeometry",
+      "line": 226,
+      "lines": 26,
+      "cyclomaticComplexity": 9
+    },
+    {
+      "file": "packages/react-viewer/src/presentation/rectangularRoi.ts",
+      "name": "setRoi",
+      "line": 73,
+      "lines": 8,
+      "cyclomaticComplexity": 9
+    },
+    {
+      "file": "apps/viewer-demo/src/PythonAgentsPanel.tsx",
+      "name": "BundledAgentsWorkspace",
+      "line": 123,
+      "lines": 101,
+      "cyclomaticComplexity": 8
+    },
+    {
+      "file": "apps/viewer-demo/src/DemoImportPanel.tsx",
+      "name": "DemoImportPanel",
+      "line": 17,
+      "lines": 62,
+      "cyclomaticComplexity": 8
+    },
+    {
+      "file": "packages/renderer-cornerstone/src/rtstructContourRenderer.ts",
+      "name": "drawRtstructContours",
+      "line": 165,
+      "lines": 29,
+      "cyclomaticComplexity": 8
+    }
+  ],
+  "largestFiles": [
+    {
+      "file": "packages/pyodide-agents/src/pyodide.worker.ts",
+      "loc": 259
+    },
+    {
+      "file": "apps/viewer-demo/src/demoImportActions.ts",
+      "loc": 259
+    },
+    {
+      "file": "packages/renderer-cornerstone/src/fusionOverlayRenderer.ts",
+      "loc": 258
+    },
+    {
+      "file": "packages/renderer-cornerstone/src/rtstructContourRenderer.ts",
+      "loc": 253
+    },
+    {
+      "file": "packages/pyodide-agents/src/pythonWorkerProtocol.ts",
+      "loc": 252
+    },
+    {
+      "file": "packages/renderer-cornerstone/src/cornerstoneStackRenderer.ts",
+      "loc": 250
+    },
+    {
+      "file": "apps/viewer-demo/src/DemoIrdosePanel.tsx",
+      "loc": 248
+    },
+    {
+      "file": "packages/react-viewer/src/index.tsx",
+      "loc": 246
+    },
+    {
+      "file": "packages/host-integration/src/irdoseShareManifest.ts",
+      "loc": 241
+    },
+    {
+      "file": "apps/viewer-demo/src/PythonAgentsPanel.tsx",
+      "loc": 241
+    }
+  ],
+  "thresholds": {
+    "maxCyclomaticComplexity": 12,
+    "maxFunctionLines": 140,
+    "maxFileLines": 260
+  },
+  "comparisonBands": {
+    "cyclomaticComplexity": [
+      {
+        "label": "A low risk",
+        "max": 5
+      },
+      {
+        "label": "B low risk",
+        "max": 10
+      },
+      {
+        "label": "C moderate risk",
+        "max": 20
+      },
+      {
+        "label": "D high risk",
+        "max": 30
+      },
+      {
+        "label": "E very high risk",
+        "max": 40
+      },
+      {
+        "label": "F unstable",
+        "max": null
+      }
+    ],
+    "functionLines": [
+      {
+        "label": "A compact",
+        "max": 50
+      },
+      {
+        "label": "B acceptable",
+        "max": 100
+      },
+      {
+        "label": "C guarded",
+        "max": 140
+      },
+      {
+        "label": "D refactor soon",
+        "max": 200
+      },
+      {
+        "label": "E excessive",
+        "max": null
+      }
+    ],
+    "fileLines": [
+      {
+        "label": "A compact",
+        "max": 120
+      },
+      {
+        "label": "B acceptable",
+        "max": 200
+      },
+      {
+        "label": "C guarded",
+        "max": 260
+      },
+      {
+        "label": "D split soon",
+        "max": 400
+      },
+      {
+        "label": "E excessive",
+        "max": null
+      }
+    ]
+  },
+  "violations": []
+}

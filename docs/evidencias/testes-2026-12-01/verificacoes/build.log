@@ -1,0 +1,108 @@
+
+> ipen-edgepy-viewer@0.3.0 build
+> npm run build --workspaces --if-present
+
+
+> @pycom-next/core@0.3.0 build
+> tsc --noEmit
+
+
+> @pycom-next/worker-runtime@0.3.0 build
+> tsc --noEmit
+
+
+> @pycom-next/dicom@0.3.0 build
+> tsc --noEmit
+
+
+> @pycom-next/renderer-cornerstone@0.3.0 build
+> tsc --noEmit
+
+
+> @pycom-next/design-system@0.3.0 build
+> tsc --noEmit
+
+
+> @pycom-next/pyodide-agents@0.3.0 build
+> tsc --noEmit
+
+
+> @pycom-next/host-integration@0.3.0 build
+> tsc --noEmit
+
+
+> @pycom-next/react-viewer@0.3.0 build
+> tsc --noEmit
+
+
+> @pycom/clinical-viewer-next-demo@0.3.0 build
+> vite build
+
+vite v7.3.6 building client environment for production...
+transforming...
+[plugin vite:resolve] Module "fs" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-libjpeg-turbo-8bit/dist/libjpegturbowasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "path" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-libjpeg-turbo-8bit/dist/libjpegturbowasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "fs" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-openjpeg/dist/openjpegwasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "path" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-openjpeg/dist/openjpegwasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "fs" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-charls/dist/charlswasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "path" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-charls/dist/charlswasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "fs" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-libjpeg-turbo-8bit/dist/libjpegturbowasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "path" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-libjpeg-turbo-8bit/dist/libjpegturbowasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "fs" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-openjph/dist/openjphjs.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "path" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-openjph/dist/openjphjs.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "fs" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-charls/dist/charlswasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "path" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-charls/dist/charlswasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "fs" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-openjpeg/dist/openjpegwasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "path" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-openjpeg/dist/openjpegwasm_decode.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "fs" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-openjph/dist/openjphjs.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "path" has been externalized for browser compatibility, imported by "/Users/yarquen/dev/ipen/ipen-edgepy-viewer/node_modules/@cornerstonejs/codec-openjph/dist/openjphjs.js". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+✓ 946 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                        0.40 kB │ gzip:   0.27 kB
+dist/assets/pyodide.worker-DJJLzgrV.js                 6.00 kB
+dist/assets/uncompressedDecodeWorker-CTHNgxAx.js       6.92 kB
+dist/assets/rtstructContourWorker-DJa85v4H.js         33.82 kB
+dist/assets/dicomInventoryWorker-DCAwCztD.js          42.72 kB
+dist/assets/charlswasm_decode-484ovEoR.wasm          145.70 kB │ gzip:  48.34 kB
+dist/assets/decodeImageFrameWorker-ChoxsR2L.js       149.03 kB
+dist/assets/libjpegturbowasm_decode-daqMmuVl.wasm    178.74 kB │ gzip:  69.02 kB
+dist/assets/openjpegwasm_decode-B3gWTHpv.wasm        255.49 kB │ gzip:  84.16 kB
+dist/assets/openjphjs-C-BUUy4a.wasm                2,094.92 kB │ gzip: 635.65 kB
+dist/assets/index-80C2UDae.css                        39.11 kB │ gzip:   6.85 kB
+dist/assets/index-BVwbNLNN.js                          0.68 kB │ gzip:   0.39 kB
+dist/assets/index-BGBgEqGH.js                          2.73 kB │ gzip:   1.18 kB
+dist/assets/index-Cy2uJ_MN.js                          6.28 kB │ gzip:   2.34 kB
+dist/assets/jpeg-B-x1txLf.js                          10.49 kB │ gzip:   4.43 kB
+dist/assets/lossless-CyYqoyFe.js                      14.79 kB │ gzip:   4.30 kB
+dist/assets/index-e7rdVC74.js                         40.13 kB │ gzip:  14.11 kB
+dist/assets/index-B5fiB6ig.js                         49.18 kB │ gzip:  16.41 kB
+dist/assets/index-BbppBxRH.js                         78.84 kB │ gzip:  31.16 kB
+dist/assets/index-s1EJrwOj.js                        201.42 kB │ gzip:  65.58 kB
+dist/assets/index-CwsJYSNu.js                        202.96 kB │ gzip:  65.11 kB
+dist/assets/index-DG2tgpPK.js                        458.90 kB │ gzip: 139.76 kB
+dist/assets/index-nmw46s3J.js                        782.15 kB │ gzip: 207.87 kB
+dist/assets/imageRetrievalPoolManager-CC5V54GS.js  1,245.90 kB │ gzip: 344.12 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.69s
+
+> @pycom/clinical-viewer-next-docs@0.2.0 build
+> node scripts/run-mkdocs.mjs build --strict
+
+
+[33m │  [1mMaterial for MkDocs reaches end of life on May 5, 2027.[0m
+[33m │[0m  Critical fixes and security updates continue until that date.
+[33m │[0m
+[33m │[0m  Zensical is its maintained successor, built by the same team.
+[33m │[0m  Try it alongside MkDocs with your existing mkdocs.yml:
+[33m │[0m  [36m[4mhttps://zensical.org/docs/compatibility/mkdocs/migration/[0m
+
+[90m  To disable this warning, set NO_MKDOCS_2_WARNING=1.[0m
+
+INFO    -  Cleaning site directory
+INFO    -  Building documentation to directory: /Users/yarquen/dev/ipen/ipen-edgepy-viewer/apps/docs-site/site
+INFO    -  Documentation built in 0.33 seconds

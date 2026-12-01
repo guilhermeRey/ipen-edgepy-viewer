@@ -1,0 +1,32 @@
+
+> @pycom-next/core@0.3.0 test:coverage
+> vitest run --coverage --reporter=default --reporter=json --outputFile=../../coverage/core/tests.json
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/core
+      Coverage enabled with v8
+
+ ✓ src/studyUpdates.test.ts (4 tests) 4ms
+ ✓ src/studyAssembly.test.ts (13 tests) 12ms
+ ✓ src/overlayAssociation.test.ts (7 tests) 5ms
+ ✓ src/index.test.ts (8 tests) 6ms
+ ✓ src/controlPlaneSnapshot.test.ts (13 tests) 4ms
+
+ Test Files  5 passed (5)
+      Tests  45 passed (45)
+   Start at  23:40:33
+   Duration  328ms (transform 112ms, setup 0ms, import 213ms, tests 30ms, environment 0ms)
+
+JSON report written to /Users/yarquen/dev/ipen/ipen-edgepy-viewer/coverage/core/tests.json
+ % Coverage report from v8
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+----------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 100% ( 61/61 )
+Branches     : 100% ( 44/44 )
+Functions    : 100% ( 25/25 )
+Lines        : 100% ( 59/59 )
+================================================================================

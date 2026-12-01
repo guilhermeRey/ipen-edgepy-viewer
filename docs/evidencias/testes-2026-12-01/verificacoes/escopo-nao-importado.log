@@ -1,0 +1,41 @@
+
+> ipen-edgepy-viewer@0.3.0 test:coverage:core
+> npm run test:coverage --workspace=@pycom-next/core
+
+
+> @pycom-next/core@0.3.0 test:coverage
+> vitest run --coverage
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/core
+      Coverage enabled with v8
+
+
+ Test Files  5 passed (5)
+      Tests  45 passed (45)
+   Start at  23:39:08
+   Duration  236ms (transform 270ms, setup 0ms, import 324ms, tests 33ms, environment 0ms)
+
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   95.31 |       88 |   89.28 |   95.16 |                   
+ ...eScopeProbe.ts |       0 |        0 |       0 |       0 | 3-11              
+-------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 95.31% ( 61/64 )
+Branches     : 88% ( 44/50 )
+Functions    : 89.28% ( 25/28 )
+Lines        : 95.16% ( 59/62 )
+================================================================================
+ERROR: Coverage for functions (89.28%) does not meet global threshold (90%)
+ERROR: Coverage for branches (88%) does not meet global threshold (90%)
+npm error Lifecycle script `test:coverage` failed with error:
+npm error code 1
+npm error path /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/core
+npm error workspace @pycom-next/core@0.3.0
+npm error location /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/core
+npm error command failed
+npm error command sh -c vitest run --coverage

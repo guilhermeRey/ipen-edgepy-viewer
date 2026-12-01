@@ -1,0 +1,35 @@
+unit-tests	Measure core coverage	﻿2026-12-01T02:42:03.3738868Z ##[group]Run npm run test:coverage:core -- -- --reporter=default --reporter=json --outputFile=../../coverage/core/tests.json
+unit-tests	Measure core coverage	2026-12-01T02:42:03.3739665Z [36;1mnpm run test:coverage:core -- -- --reporter=default --reporter=json --outputFile=../../coverage/core/tests.json[0m
+unit-tests	Measure core coverage	2026-12-01T02:42:03.3765408Z shell: /usr/bin/bash -e {0}
+unit-tests	Measure core coverage	2026-12-01T02:42:03.3765672Z ##[endgroup]
+unit-tests	Measure core coverage	2026-12-01T02:42:03.4657288Z 
+unit-tests	Measure core coverage	2026-12-01T02:42:03.4657822Z > ipen-edgepy-viewer@0.3.0 test:coverage:core
+unit-tests	Measure core coverage	2026-12-01T02:42:03.4658658Z > npm run test:coverage --workspace=@pycom-next/core -- --reporter=default --reporter=json --outputFile=../../coverage/core/tests.json
+unit-tests	Measure core coverage	2026-12-01T02:42:03.4659135Z 
+unit-tests	Measure core coverage	2026-12-01T02:42:03.5796089Z 
+unit-tests	Measure core coverage	2026-12-01T02:42:03.5796765Z > @pycom-next/core@0.3.0 test:coverage
+unit-tests	Measure core coverage	2026-12-01T02:42:03.5797582Z > vitest run --coverage --reporter=default --reporter=json --outputFile=../../coverage/core/tests.json
+unit-tests	Measure core coverage	2026-12-01T02:42:03.5797963Z 
+unit-tests	Measure core coverage	2026-12-01T02:42:03.8874325Z 
+unit-tests	Measure core coverage	2026-12-01T02:42:03.8877129Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/packages/core[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:03.8878305Z       [2mCoverage enabled with [22m[33mv8[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:03.8878683Z 
+unit-tests	Measure core coverage	2026-12-01T02:42:04.2086993Z  [32m✓[39m src/index.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.2105502Z  [32m✓[39m src/controlPlaneSnapshot.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.2308190Z  [32m✓[39m src/studyAssembly.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.3893142Z  [32m✓[39m src/studyUpdates.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.3958898Z  [32m✓[39m src/overlayAssociation.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4219770Z 
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4224272Z [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4225746Z [2m      Tests [22m [1m[32m45 passed[39m[22m[90m (45)[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4226800Z [2m   Start at [22m 02:42:03
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4228141Z [2m   Duration [22m 526ms[2m (transform 223ms, setup 0ms, import 313ms, tests 61ms, environment 1ms)[22m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4229027Z 
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4242857Z JSON report written to /home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/coverage/core/tests.json
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4250088Z [34m % [39m[2mCoverage report from [22m[33mv8[39m
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4271121Z ----------|---------|----------|---------|---------|-------------------
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4271974Z File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4272906Z ----------|---------|----------|---------|---------|-------------------
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4275585Z All files |     100 |      100 |     100 |     100 |                   
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4276371Z  index.ts |     100 |      100 |     100 |     100 |                   
+unit-tests	Measure core coverage	2026-12-01T02:42:04.4277220Z ----------|---------|----------|---------|---------|-------------------

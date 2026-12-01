@@ -1,0 +1,40 @@
+
+> @pycom-next/core@0.3.0 test:coverage
+> vitest run --coverage --reporter=default --reporter=json --outputFile=../../coverage/core/tests.json
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/core
+      Coverage enabled with v8
+
+ ✓ src/index.test.ts (8 tests) 5ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  23:34:15
+   Duration  159ms (transform 28ms, setup 0ms, import 37ms, tests 5ms, environment 0ms)
+
+JSON report written to /Users/yarquen/dev/ipen/ipen-edgepy-viewer/coverage/core/tests.json
+ % Coverage report from v8
+----------|---------|----------|---------|---------|----------------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s          
+----------|---------|----------|---------|---------|----------------------------
+All files |   81.96 |    61.36 |      92 |   81.35 |                            
+ index.ts |   81.96 |    61.36 |      92 |   81.35 | ...181-182,205,211-217,246 
+----------|---------|----------|---------|---------|----------------------------
+
+=============================== Coverage summary ===============================
+Statements   : 81.96% ( 50/61 )
+Branches     : 61.36% ( 27/44 )
+Functions    : 92% ( 23/25 )
+Lines        : 81.35% ( 48/59 )
+================================================================================
+ERROR: Coverage for lines (81.35%) does not meet global threshold (90%)
+ERROR: Coverage for statements (81.96%) does not meet global threshold (90%)
+ERROR: Coverage for branches (61.36%) does not meet global threshold (90%)
+npm error Lifecycle script `test:coverage` failed with error:
+npm error code 1
+npm error path /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/core
+npm error workspace @pycom-next/core@0.3.0
+npm error location /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/core
+npm error command failed
+npm error command sh -c vitest run --coverage --reporter=default --reporter=json --outputFile=../../coverage/core/tests.json

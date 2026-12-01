@@ -1,0 +1,157 @@
+unit-tests	Run npm run test:unit	﻿2026-12-01T02:41:56.5073865Z ##[group]Run npm run test:unit
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.5074171Z [36;1mnpm run test:unit[0m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.5099394Z shell: /usr/bin/bash -e {0}
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.5099665Z ##[endgroup]
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.5996071Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.5998128Z > ipen-edgepy-viewer@0.3.0 test:unit
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.5999704Z > npm run test --workspace=@pycom-next/core --workspace=@pycom-next/worker-runtime --workspace=@pycom-next/dicom --workspace=@pycom-next/renderer-cornerstone --workspace=@pycom-next/pyodide-agents --workspace=@pycom-next/host-integration --workspace=@pycom-next/react-viewer --workspace=@pycom/clinical-viewer-next-demo
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.6001757Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.7201057Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.7201843Z > @pycom-next/core@0.3.0 test
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.7202764Z > vitest run
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.7203162Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.9693230Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.9695939Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/packages/core[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:56.9696836Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.2067516Z  [32m✓[39m src/index.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.2075291Z  [32m✓[39m src/controlPlaneSnapshot.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.2200821Z  [32m✓[39m src/studyAssembly.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.3728798Z  [32m✓[39m src/studyUpdates.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.3769412Z  [32m✓[39m src/overlayAssociation.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.3794888Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.3801276Z [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.3802890Z [2m      Tests [22m [1m[32m45 passed[39m[22m[90m (45)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.3803849Z [2m   Start at [22m 02:41:56
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.3805287Z [2m   Duration [22m 405ms[2m (transform 127ms, setup 0ms, import 243ms, tests 55ms, environment 1ms)[22m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.3806192Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.4119871Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.4120583Z > @pycom-next/worker-runtime@0.3.0 test
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.4121005Z > vitest run
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.4121128Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.6382887Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.6388454Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/packages/worker-runtime[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.6389627Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8386219Z  [32m✓[39m src/index.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8416229Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8420678Z [2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8421701Z [2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8422316Z [2m   Start at [22m 02:41:57
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8423444Z [2m   Duration [22m 191ms[2m (transform 43ms, setup 0ms, import 56ms, tests 8ms, environment 0ms)[22m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8432963Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8800093Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8800762Z > @pycom-next/dicom@0.3.0 test
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8801386Z > vitest run
+unit-tests	Run npm run test:unit	2026-12-01T02:41:57.8801582Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.1133810Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.1138437Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/packages/dicom[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.1139335Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.4460750Z  [32m✓[39m src/adapters/dicomParserMetadataReader.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.4890020Z  [32m✓[39m src/clinicalStudyMapping.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.5232310Z  [32m✓[39m src/index.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 47[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6013089Z  [32m✓[39m src/workers/dicomInventoryWorkerClient.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 4[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6336679Z  [32m✓[39m src/workers/rtstructContourWorkerClient.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 4[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6359297Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6363411Z [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6364887Z [2m      Tests [22m [1m[32m30 passed[39m[22m[90m (30)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6365923Z [2m   Start at [22m 02:41:58
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6367578Z [2m   Duration [22m 511ms[2m (transform 366ms, setup 0ms, import 547ms, tests 82ms, environment 1ms)[22m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6368685Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6777208Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6777932Z > @pycom-next/renderer-cornerstone@0.3.0 test
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6778512Z > vitest run
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.6778726Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.9051859Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.9057276Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/packages/renderer-cornerstone[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:58.9058202Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.1861805Z  [32m✓[39m src/mhdDoseVolume.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 22[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.1917773Z  [32m✓[39m src/rtstructSliceNavigation.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.2157626Z  [32m✓[39m src/rtstructContourRenderer.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.3864791Z  [32m✓[39m src/cornerstoneViewportLifecycle.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.3963927Z  [32m✓[39m src/fusionOverlayImageData.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.5434676Z  [32m✓[39m src/overlayGeometryMetadata.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6074086Z  [32m✓[39m src/cornerstoneWindowLevel.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6223346Z  [32m✓[39m src/cornerstoneViewportCommands.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6842235Z  [32m✓[39m src/cornerstoneCurrentImage.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 4[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6866914Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6871261Z [2m Test Files [22m [1m[32m9 passed[39m[22m[90m (9)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6872233Z [2m      Tests [22m [1m[32m20 passed[39m[22m[90m (20)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6873103Z [2m   Start at [22m 02:41:58
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6874200Z [2m   Duration [22m 771ms[2m (transform 427ms, setup 0ms, import 649ms, tests 80ms, environment 1ms)[22m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.6875684Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.7358274Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.7358905Z > @pycom-next/pyodide-agents@0.3.0 test
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.7360209Z > vitest run
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.7360448Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.9596985Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.9604289Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/packages/pyodide-agents[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:41:59.9604799Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.2190182Z  [32m✓[39m src/pythonWorkerProtocol.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.2257892Z  [32m✓[39m src/pyscriptRuntime.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.2341720Z  [32m✓[39m src/pythonAgentLoader.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.3657298Z  [32m✓[39m src/pythonWorkerRuntime.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.3698314Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.3702274Z [2m Test Files [22m [1m[32m4 passed[39m[22m[90m (4)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.3703868Z [2m      Tests [22m [1m[32m18 passed[39m[22m[90m (18)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.3705108Z [2m   Start at [22m 02:41:59
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.3706228Z [2m   Duration [22m 399ms[2m (transform 178ms, setup 0ms, import 267ms, tests 49ms, environment 0ms)[22m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.3707764Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.4113328Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.4114053Z > @pycom-next/host-integration@0.3.0 test
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.4115007Z > vitest run
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.4115204Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.6253357Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.6255315Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/packages/host-integration[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.6256281Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.9302737Z  [32m✓[39m src/irdoseShareManifest.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.9344345Z  [32m✓[39m src/irdoseStaticHandoff.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:00.9502663Z  [32m✓[39m src/irdosePackageUnpack.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1091943Z  [32m✓[39m src/index.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1154650Z  [32m✓[39m src/irdosePackageDownload.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1178660Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1183357Z [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1184717Z [2m      Tests [22m [1m[32m22 passed[39m[22m[90m (22)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1185827Z [2m   Start at [22m 02:42:00
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1187220Z [2m   Duration [22m 482ms[2m (transform 171ms, setup 0ms, import 459ms, tests 68ms, environment 1ms)[22m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1188375Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1305007Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1305544Z > @pycom-next/react-viewer@0.3.0 test
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1306097Z > vitest run
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.1306317Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.3513037Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.3515074Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/packages/react-viewer[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.3515698Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.5945360Z  [32m✓[39m src/presentation/ctWindowLevel.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.6073150Z  [32m✓[39m src/presentation/rtstructRoiState.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.6092234Z  [32m✓[39m src/presentation/studyPresentation.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7460567Z  [32m✓[39m src/presentation/cinePlayback.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7472853Z  [32m✓[39m src/presentation/rectangularRoi.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7509018Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7512850Z [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7514063Z [2m      Tests [22m [1m[32m20 passed[39m[22m[90m (20)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7514925Z [2m   Start at [22m 02:42:01
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7516560Z [2m   Duration [22m 389ms[2m (transform 150ms, setup 0ms, import 260ms, tests 30ms, environment 1ms)[22m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7518545Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7930257Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7930923Z > @pycom/clinical-viewer-next-demo@0.3.0 test
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7931322Z > vitest run
+unit-tests	Run npm run test:unit	2026-12-01T02:42:01.7931448Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:02.0400372Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:02.0403305Z [1m[30m[46m RUN [49m[39m[22m [36mv4.1.11 [39m[90m/home/runner/work/ipen-edgepy-viewer/ipen-edgepy-viewer/apps/viewer-demo[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:02.0404173Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:02.3924277Z  [32m✓[39m src/localImportFiles.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 22[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:02.4053083Z  [32m✓[39m src/studyBuilder.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 24[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:02.7686383Z  [32m✓[39m src/doseAgentInput.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:02.9124220Z  [32m✓[39m src/demoImportActions.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 15[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:02.9194042Z  [32m✓[39m src/demoAgentsPanel.test.tsx [2m([22m[2m1 test[22m[2m)[22m[32m 10[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.0520695Z  [32m✓[39m src/hostManifestImport.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 37[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.1124919Z  [32m✓[39m src/pyscriptEditorResult.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.1500706Z  [32m✓[39m src/pyscriptEditorInput.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 3[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.2813371Z  [32m✓[39m src/demoInventoryImport.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 7[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.2921557Z  [32m✓[39m src/viewerConfig.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.3138397Z  [32m✓[39m src/PythonAgentResult.test.tsx [2m([22m[2m2 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.3167551Z 
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.3171580Z [2m Test Files [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.3172696Z [2m      Tests [22m [1m[32m24 passed[39m[22m[90m (24)[39m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.3173422Z [2m   Start at [22m 02:42:02
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.3174533Z [2m   Duration [22m 1.27s[2m (transform 1.14s, setup 0ms, import 1.86s, tests 142ms, environment 1ms)[22m
+unit-tests	Run npm run test:unit	2026-12-01T02:42:03.3176449Z 

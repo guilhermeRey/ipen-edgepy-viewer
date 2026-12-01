@@ -1,0 +1,2 @@
+# Preserve raw tool logs, including alignment whitespace emitted by reporters.
+docs/evidencias/**/*.log -whitespace
