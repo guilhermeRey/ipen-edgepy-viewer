@@ -47,8 +47,8 @@ packages/
 
 ## Requisitos
 
-- Node.js 24 ou compatível.
-- npm 10 ou compatível.
+- Node.js **24.23.0**, fixado em `.nvmrc` e usado na CI.
+- npm **11.21.3**, distribuído com essa versão do Node.
 - Python 3 para construir a documentação MkDocs.
 - Navegador moderno com Web Workers e WebAssembly.
 
@@ -65,13 +65,33 @@ Abra `http://localhost:5173`.
 
 ```bash
 npm run typecheck
-npm run test
+npm run test:unit
+npm run test:coverage:core
 npm run metrics:check
 npm run verify-all
 npm run build
 ```
 
 `verify-all` executa lint, detecção de dependências circulares e orçamento de duplicação. Os limites de métricas ficam em `software-metrics.config.json` e `.jscpd.json`.
+
+`test:unit` executa os oito workspaces de testes TypeScript. `test:coverage:core`
+mede somente `packages/core/src/**/*.ts` com Vitest/V8, incluindo módulos não
+importados pelos testes e excluindo `*.test.ts` e declarações `*.d.ts`. O limite
+é **90% em cada dimensão: linhas, instruções, funções e ramos**. Qualquer
+dimensão abaixo do limite faz o comando falhar.
+
+Os relatórios HTML, JSON e LCOV ficam em `coverage/core/` (abra
+`coverage/core/index.html`). O workflow
+[Unit tests and core coverage](.github/workflows/unit-tests.yml) executa
+tipagem, os oito workspaces e cobertura em `push`, `pull_request` e execução
+manual, publicando os relatórios por 90 dias, inclusive se a cobertura falhar.
+Consulte os [contratos, limites e reprodução da evidência](docs/testes-core.md).
+
+`npm run test` continua executando todos os workspaces, inclusive a documentação
+MkDocs, que requer `npm run docs:setup`. Os testes dos adaptadores usam
+substitutos de APIs externas; não equivalem a uma execução completa no navegador
+ou ao benchmark de leitura/decodificação. A cobertura tem comando próprio e
+não integra `verify-all`.
 
 ## Build hosted
 
