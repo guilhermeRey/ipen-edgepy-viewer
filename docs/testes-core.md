@@ -77,13 +77,20 @@ npm run test:coverage --workspace=@pycom-next/core -- \
 1. Fixar o commit com código, testes, configuração e lockfile.
 2. Executar os comandos sobre esse commit, registrando data/hora com fuso,
    sistema/arquitetura, versões e códigos de saída.
-3. Guardar `tests.json`, `coverage-summary.json`, `coverage-final.json`,
-   `lcov.info`, o log separado de `test:unit`, o relatório e os hashes SHA-256
-   do lockfile e da configuração em `docs/evidencias/testes-AAAA-MM-DD/`.
+3. Guardar `tests.json` e o log separado de `test:unit` em
+   `docs/evidencias/testes-AAAA-MM-DD/`. O JSON desta execução inclui
+   `coverageMap`, com a cobertura detalhada; dispensa versionar também JSON
+   de cobertura, LCOV e HTML. Consolidar ambiente, comandos, códigos de saída,
+   commits e hashes do lockfile/configuração em `relatorio.md`.
 4. Identificar o commit medido no relatório. O commit posterior que adiciona
    apenas a evidência não modifica a identidade do código testado.
-5. Comparar a medição inicial e final com a mesma configuração e provedor.
-   Preservar também a falha inicial, se ocorrer.
+5. Comparar a medição inicial e final com a mesma configuração e provedor,
+   preservando em `inicial/` os dois arquivos brutos da primeira coleta.
+   Registrar também a falha inicial de cobertura, se ocorrer.
+6. Gerar `SHA256SUMS` para conferir os cinco arquivos preservados.
+
+O [registro de 01/12/2026](evidencias/testes-2026-12-01/relatorio.md) usa esse
+conjunto mínimo de seis arquivos.
 
 `coverage/` permanece ignorada pelo Git. Os arquivos selecionados em
 `docs/evidencias/` preservam a evidência da entrega independentemente da retenção
