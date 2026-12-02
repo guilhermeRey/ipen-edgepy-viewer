@@ -1,0 +1,2 @@
+# Preserve the final blank line emitted in the original test logs.
+docs/evidencias/**/testes-unitarios.log whitespace=-blank-at-eof

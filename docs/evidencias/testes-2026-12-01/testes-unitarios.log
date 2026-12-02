@@ -1,0 +1,108 @@
+
+> ipen-edgepy-viewer@0.3.0 test:unit
+> npm run test --workspace=@pycom-next/core --workspace=@pycom-next/worker-runtime --workspace=@pycom-next/dicom --workspace=@pycom-next/renderer-cornerstone --workspace=@pycom-next/pyodide-agents --workspace=@pycom-next/host-integration --workspace=@pycom-next/react-viewer --workspace=@pycom/clinical-viewer-next-demo
+
+
+> @pycom-next/core@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/core
+
+
+ Test Files  5 passed (5)
+      Tests  45 passed (45)
+   Start at  23:40:33
+   Duration  385ms (transform 554ms, setup 0ms, import 774ms, tests 58ms, environment 0ms)
+
+
+> @pycom-next/worker-runtime@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/worker-runtime
+
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  23:40:33
+   Duration  142ms (transform 36ms, setup 0ms, import 45ms, tests 7ms, environment 0ms)
+
+
+> @pycom-next/dicom@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/dicom
+
+
+ Test Files  5 passed (5)
+      Tests  30 passed (30)
+   Start at  23:40:34
+   Duration  297ms (transform 477ms, setup 0ms, import 573ms, tests 52ms, environment 0ms)
+
+
+> @pycom-next/renderer-cornerstone@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/renderer-cornerstone
+
+
+ Test Files  9 passed (9)
+      Tests  20 passed (20)
+   Start at  23:40:34
+   Duration  456ms (transform 660ms, setup 0ms, import 900ms, tests 73ms, environment 1ms)
+
+
+> @pycom-next/pyodide-agents@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/pyodide-agents
+
+
+ Test Files  4 passed (4)
+      Tests  18 passed (18)
+   Start at  23:40:35
+   Duration  193ms (transform 231ms, setup 0ms, import 273ms, tests 28ms, environment 0ms)
+
+
+> @pycom-next/host-integration@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/host-integration
+
+
+ Test Files  5 passed (5)
+      Tests  22 passed (22)
+   Start at  23:40:36
+   Duration  276ms (transform 360ms, setup 0ms, import 613ms, tests 59ms, environment 0ms)
+
+
+> @pycom-next/react-viewer@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/packages/react-viewer
+
+
+ Test Files  5 passed (5)
+      Tests  20 passed (20)
+   Start at  23:40:36
+   Duration  275ms (transform 513ms, setup 0ms, import 570ms, tests 14ms, environment 0ms)
+
+
+> @pycom/clinical-viewer-next-demo@0.3.0 test
+> vitest run
+
+
+ RUN  v4.1.11 /Users/yarquen/dev/ipen/ipen-edgepy-viewer/apps/viewer-demo
+
+
+ Test Files  11 passed (11)
+      Tests  24 passed (24)
+   Start at  23:40:37
+   Duration  767ms (transform 2.02s, setup 0ms, import 2.82s, tests 103ms, environment 1ms)
+
