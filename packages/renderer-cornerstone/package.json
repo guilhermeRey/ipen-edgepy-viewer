@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@cornerstonejs/core": "^4.22.4",
-    "@cornerstonejs/dicom-image-loader": "^4.22.4",
+    "@cornerstonejs/dicom-image-loader": "^5.22.1",
     "@pycom-next/core": "0.3.0",
     "@pycom-next/dicom": "0.3.0",
     "@pycom-next/react-viewer": "0.3.0",
